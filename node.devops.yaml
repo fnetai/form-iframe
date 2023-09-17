@@ -1,0 +1,19 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/form-iframe"
+        version: 0.1.12
+    build:
+      id: a3221ef6-1a9f-4c56-b3bb-b394d29fd110
+      ts: 1694986225372
+  - name: gitlab
+    deploy:
+      params:
+        name: form-iframe
+        branch: staging
+    enabled: true
+    build:
+      id: a3221ef6-1a9f-4c56-b3bb-b394d29fd110
+      ts: 1694986232329
