@@ -4,10 +4,10 @@ targets:
     deploy:
       params:
         name: "@flownet/form-iframe"
-        version: 0.1.15
+        version: 0.1.16
     build:
-      id: 24734ec6-d84f-4817-9e4e-c44d4d582e39
-      ts: 1695315777820
+      id: 5pPP2heIwdAQY9193Tv6mhBu
+      ts: 1696559559149
   - name: gitlab
     deploy:
       params:
@@ -15,5 +15,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: 24734ec6-d84f-4817-9e4e-c44d4d582e39
-      ts: 1695315786682
+      id: 5pPP2heIwdAQY9193Tv6mhBu
+      ts: 1696559566644
