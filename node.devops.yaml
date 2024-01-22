@@ -4,7 +4,7 @@ targets:
     params:
       name: "@flownet/form-iframe"
       version: 0.1.17
-  - name: gcs
+  - name: fnet-package
     enabled: true
     params:
       name: "@flownet/form-iframe"
