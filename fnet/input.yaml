@@ -1,0 +1,35 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+type: object
+properties:
+  src:
+    type: string
+    description: URL loaded into the iframe
+    format: uri
+  allow:
+    type: string
+    description: Permissions for iframe content
+    default: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowFullScreen:
+    type: boolean
+    description: Enables full screen mode for the iframe
+    default: true
+  style:
+    type: object
+    description: CSS styles for the iframe
+    properties:
+      width:
+        type: string
+        description: Width of the iframe
+        default: "100%"
+      height:
+        type: string
+        description: Height of the iframe
+        default: "100%"
+      border:
+        type: string
+        description: Border style of the iframe
+        default: "none"
+    additionalProperties: false
+required:
+  - src
+additionalProperties: false

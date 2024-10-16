@@ -1,0 +1,11 @@
+npm-publish:
+  type: npm
+  enabled: true
+  version: 0.1.19
+  params:
+    name: "@flownet/form-iframe"
+  # - name: fnet-package
+  #   enabled: true
+  #   params:
+  #     name: "@flownet/form-iframe"
+  #     version: 0.1.18

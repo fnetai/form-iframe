@@ -1,7 +1,18 @@
-The 'form-iframe' project primarily serves to display content from another source (which could be a web page or a video) in the current webpage without the need to navigate or redirect the user to that source. The content source is received through a property (src), and it is then displayed in an area that takes the full width and height of its containing element.
+# @flownet/form-iframe
 
-This project provides the user with functionality such as the ability to autoplay media, use their device's accelerometer and gyroscope, write to the clipboard, handle encrypted media data, picture-in-picture viewing, and web sharing. These features can greatly enhance the user's experience depending on the content.
+This project provides a straightforward solution for embedding and displaying content within an iframe using React. It utilizes a reusable component that makes integrating external web pages or applications into your React application both simple and efficient.
 
-One significant property is that the project allows fullscreen viewing, which can be of great use when viewing media that is best viewed in fullscreen mode, such as videos or interactive applications. 
+## How It Works
 
-By using this project, the user can interact with diverse types of content that are served through an iframe, right in the current website, enhancing the browsing experience by providing seamless integration of external content.
+The `@flownet/form-iframe` project primarily functions as a React component that wraps iframe functionality. By using this component, users can seamlessly embed external content, such as web pages, multimedia, or services, into their React applications without manually handling iframe HTML tags and attributes.
+
+## Key Features
+
+- **Easy Integration**: Embed an iframe with minimal setup by simply passing the desired URL through the `src` prop.
+- **Responsive Design**: The iframe is designed to occupy the full width and height of its container, adjusting dynamically to ensure the best possible display on any device.
+- **Full-Screen Support**: Users can enjoy content in full-screen mode, thanks to the iframe's fullscreen capabilities.
+- **Comprehensive Permissions**: The component includes necessary permissions to enhance the user experience, such as autoplay, clipboard write, and media controls.
+
+## Conclusion
+
+`@flownet/form-iframe` offers a practical and minimalistic approach to embedding iframes within React applications. It serves as a handy tool for developers needing to incorporate external content into their projects with ease and flexibility.

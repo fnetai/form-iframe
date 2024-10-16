@@ -1,3 +1,8 @@
 name: form-iframe
-npm::name: "@flownet/form-iframe"
+
+ai::name: "@flownet/form-iframe"
 s::repo.url: https://gitlab.com/fnetai/form-iframe.git
+
+features:
+  cli: false
+  iife: false
