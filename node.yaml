@@ -1,8 +1,10 @@
 name: form-iframe
 
-ai::name: "@flownet/form-iframe"
+ai::name: "@fnet/form-iframe"
 s::repo.url: https://gitlab.com/fnetai/form-iframe.git
 
 features:
   cli: false
-  iife: false
+  s::app.extend: false
+
+  t::dev::s::app.extend: true  
