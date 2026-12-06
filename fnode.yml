@@ -1,7 +1,7 @@
 name: form-iframe
 
 ai::name: "@fnet/form-iframe"
-s::repo.url: https://gitlab.com/fnetai/form-iframe.git
+s::repo.url: https://github.com/fnetai/form-iframe.git
 
 features:
   cli: false
