@@ -4,6 +4,7 @@ ai::name: "@fnet/form-iframe"
 s::repo.url: https://github.com/fnetai/form-iframe.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
 
